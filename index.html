@@ -663,29 +663,21 @@ const music = document.getElementById("bgMusic");
 
 if (music) {
   music.volume = 0.07;
-
-  let musicStarted = false;
+  music.loop = true;
 
   async function startMusic() {
-    if (musicStarted) return;
+    if (!music.paused) return;
 
     try {
       await music.play();
-
-      musicStarted = true;
-
-      document.removeEventListener("pointerdown", startMusic);
-      document.removeEventListener("touchstart", startMusic);
-      document.removeEventListener("click", startMusic);
-
-      console.log("Música iniciada com sucesso!");
+      console.log("Música tocando!");
     } catch (error) {
-      console.log("Aguardando novo toque para iniciar:", error);
+      console.log("O navegador bloqueou o áudio. Toque novamente.");
     }
   }
 
   document.addEventListener("pointerdown", startMusic);
-  document.addEventListener("touchstart", startMusic);
+  document.addEventListener("touchend", startMusic);
   document.addEventListener("click", startMusic);
 }
 </script>
