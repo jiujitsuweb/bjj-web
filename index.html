@@ -29,8 +29,7 @@ body {
   justify-content: center;
   align-items: center;
   font-family: Quicksand, sans-serif;
-  background:
-    radial-gradient(ellipse at 50% 45%, #a51c35 0%, #650d23 45%, #250711 100%);
+  background: radial-gradient(ellipse at 50% 45%, #a51c35 0%, #650d23 45%, #250711 100%);
 }
 
 body::before {
@@ -125,18 +124,18 @@ body::before {
   box-shadow: 0 0 10px currentColor;
 }
 
-.bulb:nth-child(1) { top: 25px; left: 65px; color: #ffdf67; background: currentColor; }
-.bulb:nth-child(2) { top: 55px; left: 35px; color: #ff526c; background: currentColor; animation-delay: .3s; }
-.bulb:nth-child(3) { top: 65px; left: 90px; color: #6ce6ff; background: currentColor; animation-delay: .7s; }
-.bulb:nth-child(4) { top: 95px; left: 20px; color: #ffe17a; background: currentColor; animation-delay: .5s; }
-.bulb:nth-child(5) { top: 105px; left: 75px; color: #ff526c; background: currentColor; animation-delay: .9s; }
-.bulb:nth-child(6) { top: 130px; left: 45px; color: #6ce6ff; background: currentColor; animation-delay: .2s; }
-.bulb:nth-child(7) { top: 150px; left: 95px; color: #ffe17a; background: currentColor; animation-delay: .6s; }
-.bulb:nth-child(8) { top: 170px; left: 65px; color: #ff526c; background: currentColor; animation-delay: .4s; }
+.bulb:nth-child(1) { top:25px; left:65px; color:#ffdf67; background:currentColor; }
+.bulb:nth-child(2) { top:55px; left:35px; color:#ff526c; background:currentColor; animation-delay:.3s; }
+.bulb:nth-child(3) { top:65px; left:90px; color:#6ce6ff; background:currentColor; animation-delay:.7s; }
+.bulb:nth-child(4) { top:95px; left:20px; color:#ffe17a; background:currentColor; animation-delay:.5s; }
+.bulb:nth-child(5) { top:105px; left:75px; color:#ff526c; background:currentColor; animation-delay:.9s; }
+.bulb:nth-child(6) { top:130px; left:45px; color:#6ce6ff; background:currentColor; animation-delay:.2s; }
+.bulb:nth-child(7) { top:150px; left:95px; color:#ffe17a; background:currentColor; animation-delay:.6s; }
+.bulb:nth-child(8) { top:170px; left:65px; color:#ff526c; background:currentColor; animation-delay:.4s; }
 
 @keyframes blink {
-  from { opacity: .3; transform: scale(.8); }
-  to { opacity: 1; transform: scale(1.4); }
+  from { opacity:.3; transform:scale(.8); }
+  to { opacity:1; transform:scale(1.4); }
 }
 
 .snowflake {
@@ -150,11 +149,13 @@ body::before {
 }
 
 @keyframes snowfall {
-  0% { transform: translateY(-20px) rotate(0deg); opacity: 0; }
-  10% { opacity: .9; }
-  90% { opacity: .8; }
-  100% { transform: translateY(110vh) rotate(360deg); opacity: 0; }
+  0% { transform:translateY(-20px) rotate(0deg); opacity:0; }
+  10% { opacity:.9; }
+  90% { opacity:.8; }
+  100% { transform:translateY(110vh) rotate(360deg); opacity:0; }
 }
+
+/* DIÁRIO */
 
 .scene {
   width: var(--book-width);
@@ -308,12 +309,13 @@ p {
 
 .final-title {
   font-family: Cinzel, serif;
-  font-size: 1.55rem;
+  font-size: 1.4rem;
   font-weight: 600;
   color: #a66bd2;
   letter-spacing: 1px;
   text-shadow: 0 0 7px #e5c9ff, 0 0 17px #bd79ff;
   animation: purpleGlow 2.5s infinite alternate;
+  text-align: center;
 }
 
 @keyframes purpleGlow {
@@ -325,17 +327,17 @@ p {
   color: #a32435;
   font-size: .95rem;
   letter-spacing: 2px;
-  margin-top: 10px;
+  margin-top: 8px;
 }
 
 .heart {
   font-size: 21px;
-  margin: 5px;
+  margin: 4px;
   animation: heartbeat 1.6s infinite;
 }
 
 @keyframes heartbeat {
-  50% { transform: scale(1.2); }
+  50% { transform:scale(1.2); }
 }
 
 .end-cover {
@@ -363,7 +365,7 @@ p {
 }
 
 @keyframes pulse {
-  50% { opacity: .45; }
+  50% { opacity:.45; }
 }
 
 #snow-message {
@@ -376,6 +378,8 @@ p {
   font-size: 1.3rem;
   z-index: 2;
 }
+
+/* CELULAR */
 
 @media(max-width:768px) {
   :root {
@@ -402,9 +406,7 @@ p {
     opacity: .85;
   }
 
-  .tree-emoji {
-    font-size: 100px;
-  }
+  .tree-emoji { font-size:100px; }
 
   .tree-lights {
     transform: scale(.55);
@@ -413,24 +415,74 @@ p {
     top: 15px;
   }
 
-  #hint { display: none; }
+  #hint { display:none; }
 
-  .front, .back { padding: 16px; }
-  .cover-title { font-size: 1.5rem; }
-  .cover-subtitle { font-size: 1.15rem; }
-  .cover-name { font-size: 2rem; }
-  h2 { font-size: .76rem; margin-bottom: 11px; }
-  p { font-size: 1.02rem; line-height: 1.38; margin-bottom: 9px; }
-  .recipient { font-size: 2.5rem; }
-  .final-title { font-size: 1.25rem; }
-  .final-natal { font-size: .8rem; }
+  .front, .back { padding:16px; }
+  .cover-title { font-size:1.5rem; }
+  .cover-subtitle { font-size:1.15rem; }
+  .cover-name { font-size:2rem; }
+  h2 { font-size:.76rem; margin-bottom:11px; }
+  p { font-size:1.02rem; line-height:1.38; margin-bottom:9px; }
+  .recipient { font-size:2.5rem; }
+  .final-title { font-size:1.12rem; }
+  .final-natal { font-size:.8rem; }
+
+  /* AJUSTE DA ÚLTIMA PÁGINA */
+  .last-page {
+    padding: 10px 13px !important;
+  }
+
+  .last-page .page-decoration {
+    margin-bottom: 5px;
+    font-size: 13px;
+  }
+
+  .last-page h2 {
+    font-size: .68rem;
+    margin-bottom: 7px;
+  }
+
+  .last-page p {
+    font-size: .87rem;
+    line-height: 1.2;
+    margin-bottom: 6px;
+  }
+
+  .last-page .heart {
+    font-size: 17px;
+    margin: 2px;
+  }
+
+  .last-page .final-title {
+    font-size: .98rem;
+    line-height: 1.35;
+  }
+
+  .last-page .final-natal {
+    font-size: .72rem;
+    margin-top: 5px;
+  }
 }
 
 @media(max-height:650px) and (max-width:768px) {
-  :root { --book-height: 52vh; }
-  .front, .back { padding: 10px; }
-  p { font-size: .9rem; margin-bottom: 6px; }
-  .christmas-tree { bottom: 55px; }
+  :root { --book-height:52vh; }
+
+  .front, .back { padding:10px; }
+  p { font-size:.9rem; margin-bottom:6px; }
+  .christmas-tree { bottom:55px; }
+
+  .last-page {
+    padding: 7px 10px !important;
+  }
+
+  .last-page p {
+    font-size: .78rem;
+    margin-bottom: 4px;
+  }
+
+  .last-page .final-title {
+    font-size: .9rem;
+  }
 }
 </style>
 </head>
@@ -461,6 +513,7 @@ p {
 <div class="scene">
 <div class="book" id="book">
 
+<!-- CAPA -->
 <div class="sheet" id="s1" onclick="flip(1)">
   <div class="front cover">
     <div class="cover-frame">
@@ -477,6 +530,7 @@ p {
   </div>
 </div>
 
+<!-- PÁGINA 1 -->
 <div class="sheet" id="s2" onclick="flip(2)">
   <div class="front">
     <div class="page-decoration">✦ ❄ ✦</div>
@@ -496,6 +550,7 @@ p {
   <div class="back"></div>
 </div>
 
+<!-- PÁGINA 2 -->
 <div class="sheet" id="s3" onclick="flip(3)">
   <div class="front">
     <div class="page-decoration">💜 ✦ 💜</div>
@@ -517,6 +572,7 @@ p {
   <div class="back"></div>
 </div>
 
+<!-- PÁGINA 3 -->
 <div class="sheet" id="s4" onclick="flip(4)">
   <div class="front">
     <div class="page-decoration">✧ ❤️ ✧</div>
@@ -542,6 +598,7 @@ p {
   <div class="back"></div>
 </div>
 
+<!-- PÁGINA 4 -->
 <div class="sheet" id="s5" onclick="flip(5)">
   <div class="front">
     <div class="page-decoration">❄ ✦ ❄</div>
@@ -564,6 +621,7 @@ p {
   <div class="back"></div>
 </div>
 
+<!-- PÁGINA 5 -->
 <div class="sheet" id="s6" onclick="flip(6)">
   <div class="front">
     <div class="page-decoration">💜 ✦ 💜</div>
@@ -586,6 +644,7 @@ p {
   <div class="back"></div>
 </div>
 
+<!-- PÁGINA 6 -->
 <div class="sheet" id="s7" onclick="flip(7)">
   <div class="front">
     <div class="page-decoration">✦ 💜 ✦</div>
@@ -608,8 +667,9 @@ p {
   <div class="back"></div>
 </div>
 
+<!-- ÚLTIMA PÁGINA -->
 <div class="sheet" id="s8" onclick="flip(8)">
-  <div class="front">
+  <div class="front last-page">
     <div class="page-decoration">❄ ✦ ❄</div>
     <h2>Meu presente de Natal</h2>
     <p>
@@ -621,7 +681,7 @@ p {
       Obrigado por ter aparecido nos meus dias e por tornar
       esse pouco tempo tão especial.
     </p>
-    <p style="font-size:1.05rem">Com todo o meu carinho...</p>
+    <p>Com todo o meu carinho...</p>
     <div class="heart">💜</div>
     <div class="final-title">EU TE AMO ACLICIA</div>
     <div class="final-natal">FELIZ NATAL</div>
@@ -640,11 +700,30 @@ p {
 </div>
 </div>
 
+<!-- CONTROLE DAS PÁGINAS -->
 <script>
 let currentSheet = 0;
 const totalSheets = 8;
 const book = document.getElementById("book");
 let turning = false;
+
+/* COMEÇAR SEMPRE PELA CAPA */
+function resetBook() {
+  currentSheet = 0;
+  turning = false;
+  book.classList.remove("open");
+
+  for (let i = 1; i <= totalSheets; i++) {
+    const sheet = document.getElementById("s" + i);
+    sheet.classList.remove("flipped");
+
+    // A capa fica na frente e a última página atrás.
+    sheet.style.zIndex = totalSheets - i + 1;
+  }
+}
+
+// Executa a inicialização sempre que a página é carregada.
+resetBook();
 
 function flip(sheetNum) {
   if (turning || sheetNum < 1 || sheetNum > totalSheets) return;
@@ -679,6 +758,7 @@ function flip(sheetNum) {
 }
 </script>
 
+<!-- NEVE E CRISTAIS -->
 <script>
 function createSnow() {
   const snow = document.createElement("div");
@@ -700,6 +780,7 @@ function createSnow() {
 setInterval(createSnow, 220);
 </script>
 
+<!-- IMPORTAÇÃO THREE.JS -->
 <script type="importmap">
 {
   "imports": {
@@ -708,6 +789,7 @@ setInterval(createSnow, 220);
 }
 </script>
 
+<!-- FUNDO 3D -->
 <script type="module">
 import * as THREE from "three";
 
