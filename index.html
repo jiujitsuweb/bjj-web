@@ -1108,5 +1108,14 @@ window.addEventListener("resize", () => {
 });
 </script>
 
+<script>
+const music = document.getElementById("bgMusic");
+music.volume = 0.05;
+
+document.addEventListener("pointerdown", function startMusic() {
+  music.play().catch(() => {});
+}, { once: true });
+</script>
+
 </body>
 </html>
