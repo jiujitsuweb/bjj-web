@@ -1110,10 +1110,10 @@ window.addEventListener("resize", () => {
 
 <script>
 const music = document.getElementById("bgMusic");
-music.volume = 0.05;
+music.volume = 0.07;
 
 document.addEventListener("pointerdown", function startMusic() {
-  music.play().catch(() => {});
+  music.play().catch(error => console.log("Erro ao tocar música:", error));
 }, { once: true });
 </script>
 
