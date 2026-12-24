@@ -658,7 +658,37 @@ p {
 
 <body>
 
-<audio id="bgMusic" src="https://jiujitsuweb.github.io/bjj-web/Emmanuel%20Cortes-%20Amor%20(Official%20Video)(M4A_128K).m4a" preload="auto" autoplay loop></audio>
+<script>
+const music = document.getElementById("bgMusic");
+
+if (music) {
+  music.volume = 0.07;
+
+  let musicStarted = false;
+
+  async function startMusic() {
+    if (musicStarted) return;
+
+    try {
+      await music.play();
+
+      musicStarted = true;
+
+      document.removeEventListener("pointerdown", startMusic);
+      document.removeEventListener("touchstart", startMusic);
+      document.removeEventListener("click", startMusic);
+
+      console.log("Música iniciada com sucesso!");
+    } catch (error) {
+      console.log("Aguardando novo toque para iniciar:", error);
+    }
+  }
+
+  document.addEventListener("pointerdown", startMusic);
+  document.addEventListener("touchstart", startMusic);
+  document.addEventListener("click", startMusic);
+}
+</script>
 
 <div class="glow one"></div>
 <div class="glow two"></div>
