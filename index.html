@@ -658,37 +658,54 @@ p {
 
 <body>
 
-<script>
-const music = document.getElementById("bgMusic");
 
-if (music) {
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  const music = document.createElement("audio");
+
+  music.id = "bgMusic";
+  music.preload = "auto";
+  music.loop = true;
   music.volume = 0.07;
 
-  let musicStarted = false;
+  const source = document.createElement("source");
+
+  source.src = "Emmanuel%20Cortes-%20Amor%20%28Official%20Video%29%28M4A_128K%29.m4a";
+  source.type = "audio/mp4";
+
+  music.appendChild(source);
+  document.body.appendChild(music);
+
+  let started = false;
 
   async function startMusic() {
-    if (musicStarted) return;
+    if (started) return;
 
     try {
+      music.currentTime = 0;
       await music.play();
 
-      musicStarted = true;
+      started = true;
 
       document.removeEventListener("pointerdown", startMusic);
       document.removeEventListener("touchstart", startMusic);
       document.removeEventListener("click", startMusic);
 
-      console.log("Música iniciada com sucesso!");
+      console.log("Música iniciada em loop!");
+
     } catch (error) {
-      console.log("Aguardando novo toque para iniciar:", error);
+      console.log("Aguardando próximo toque:", error);
     }
   }
 
   document.addEventListener("pointerdown", startMusic);
   document.addEventListener("touchstart", startMusic);
   document.addEventListener("click", startMusic);
-}
+
+});
 </script>
+
 
 <div class="glow one"></div>
 <div class="glow two"></div>
